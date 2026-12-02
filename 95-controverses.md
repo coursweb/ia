@@ -42,4 +42,4 @@ Lire: [Article sur RTS.ch](https://www.rts.ch/info/culture/arts-visuels/2025/art
 ### Art et musique
 
 - Janvier 2026: la plateforme Bandcamp est la première à [bannir la musique générée par IA](https://blog.bandcamp.com/2026/01/13/keeping-bandcamp-human/).
-- Novembre 2026: la plateforme Tidal [bannit la musique générée par IA](https://tidal.com/magazine/article/ai-music-is-banned/1-99745).
+- Novembre 2026: la plateforme Tidal [bannit la musique entièrement générée par IA](https://tidal.com/magazine/article/ai-music-is-banned/1-99745). Le site informe que 43% des uploads durant les trois derniers mois étaient générés par IA, et que cette mesure a été prise afin de protéger les artistes réels.
