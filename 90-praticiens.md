@@ -24,11 +24,11 @@ Né en 1968, designer, éditeur et enseignant français, dont le travail est ax�
 
 En février 2026, il donne accès à trois outils IA qu'il a développé (en Vibe Coding): 
 
-- [tissagestudio.etienne.design](https://tissagestudio.etienne.design/) - outil de génération de trames graphiques. [Voir tutoriel](https://www.linkedin.com/posts/etiennemineur_voici-un-tutoriel-qui-explique-bri%C3%A8vement-activity-7401878015795744768-Tk9_).
+- [Halftone Studio](https://etienne.design/tools/halftone/) - outil de génération de trames graphiques (nommé auparavant Tissage studio). [Voir tutoriel](https://www.linkedin.com/posts/etiennemineur_voici-un-tutoriel-qui-explique-bri%C3%A8vement-activity-7401878015795744768-Tk9_).
+- [Acid Studio](https://etienne.design/tools/acid-studio/) - outil proposant plus de 300 animations procédurales entièrement paramétrables et combinables entre elles (disponibles dans l’onglet «Compositor»). «vous pouvez vous amuser à refaire des démos vidéos dignes des DemoMakers des années 80 sur Commodore 64 ou Amiga !» (nommé auparavant Procedural Studio)
+- [Zouaq generator](https://etienne.design/tools/zouaq/generator) - "Create authentic Zellige and Zouaq patterns with the mathematical precision of the Hasba method. Export your creations as SVG for your design projects." Créé avec [Floot](https://floot.com/).
 
-- [https://proceduralstudio.etienne.design/](https://proceduralstudio.etienne.design/) - outil proposant plus de 300 animations procédurales entièrement paramétrables et combinables entre elles (disponibles dans l’onglet «Compositor»). «vous pouvez vous amuser à refaire des démos vidéos dignes des DemoMakers des années 80 sur Commodore 64 ou Amiga !»
-
-- [zouaq.etienne.design](https://zouaq.etienne.design/) - "Create authentic Zellige and Zouaq patterns with the mathematical precision of the Hasba method. Export your creations as SVG for your design projects." Créé avec [Floot](https://floot.com/).
+- La page [Tools](https://etienne.design/tools/) qui liste divers outils.
 
 ![Zouaq Generator](images/Zouaq-Generator.png)
 
