@@ -8,8 +8,7 @@ Figures inspirantes dans l'utilisation créative de l'IA.
 
 - [Vera van der Burg](https://veravanderburg.nl/), designer qui utilise l’IA dans le domaine de la céramique.
 - [Hugo Barbera](https://www.instagram.com/hugo.barbera.ai/), "AI director and one half of HumAIn, the AI directors duo specializing in professional-grade AI work for fashion, advertising, and film."
-- [Ben Millar Cole](https://benmillarcole.com/), photographe
-- En photographie : Hugo Barbera, Ben Millar Cole  
+- [Ben Millar Cole](https://benmillarcole.com/), photographe.  
 - [Karoline Georges](https://www.instagram.com/karolinegeorges.art/), écrivaine et artiste multidisciplinaire. 
 - [Grit Wolany](https://gritwolany.com/), directrice artistique et chercheuse.  
 - [Emanuele Jane Morelli](https://www.instagram.com/jane_morelli/), designer de produits.  
