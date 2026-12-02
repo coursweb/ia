@@ -39,4 +39,7 @@ Décrite comme une "poésie numérique et onirique", l'affiche de la 49e éditio
 
 Lire: [Article sur RTS.ch](https://www.rts.ch/info/culture/arts-visuels/2025/article/l-affiche-du-paleo-2026-creee-avec-l-ia-suscite-la-controverse-29080031.html)
 
+### Art et musique
+
 - Janvier 2026: la plateforme Bandcamp est la première à [bannir la musique générée par IA](https://blog.bandcamp.com/2026/01/13/keeping-bandcamp-human/).
+- Novembre 2026: la plateforme Tidal [bannit la musique générée par IA](https://tidal.com/magazine/article/ai-music-is-banned/1-99745).
